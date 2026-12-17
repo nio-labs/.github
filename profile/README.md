@@ -7,6 +7,7 @@
 Zero telemetry · Local-first · Open Source (MIT)
 
 [NioCM (Command Center)](https://github.com/nio-labs/nio-cm) •
+[NioLens (Screen-to-AI)](https://github.com/nio-labs/nio-lens) •
 [NioAI (Terminal Agent)](https://github.com/nio-labs/nio) •
 [NioXS (MicroLM Runtime)](https://github.com/nio-labs/nio-xs) •
 [Web SDK](https://github.com/nio-labs/nio-web-sdk) •
@@ -21,6 +22,7 @@ Zero telemetry · Local-first · Open Source (MIT)
 | Product | What it is | Quick Start |
 |---|---|---|
 | **[NioCM](https://github.com/nio-labs/nio-cm)** | Multi-pane spatial agentic terminal & desktop orchestrator (Rust + Vue 3 + Tauri v2) | `curl -fsSL https://raw.githubusercontent.com/nio-labs/nio-cm/main/install.sh \| bash` |
+| **[NioLens](https://github.com/nio-labs/nio-lens)** | Lightweight desktop screen-to-AI overlay powered by `Mink S`, `Mink` & CLI Agent Bridges | `npx @nio-labs/nio-lens` |
 | **[NioAI (`nio`)](https://github.com/nio-labs/nio)** | Blazing-fast AI coding agent for the terminal (`<10ms` startup, ~20MB RAM, atomic `:undo`) | `npx @nio-labs/nio-ai` |
 | **[NioXS (`nioxs`)](https://github.com/nio-labs/nio-xs)** | Native Rust MicroLM edge suite & OpenAI-compatible local gateway (`:7460`) | `npx @nio-labs/nio-xs` |
 | **[Web SDK](https://github.com/nio-labs/nio-web-sdk)** | Run quantized 135M–7B `.gguf` models directly in the browser via WebGPU + WASM SIMD | `npm install @nio-labs/web-sdk` |
@@ -70,6 +72,7 @@ flowchart LR
 
 ### Flagship Apps
 * **[nio-cm](https://github.com/nio-labs/nio-cm)** — Desktop & PWA agentic terminal with 10-pane spatial grid, worktree isolation, checkpoints, and voice prompt bar. ([Docs](https://nio-labs.github.io/nio-cm/))
+* **[nio-lens](https://github.com/nio-labs/nio-lens)** — Standalone Tauri v2 screen-to-AI overlay with freeze-frame capture, local OCR, SQLite chat history, and `nio`/`agy`/`claude`/`codex`/`opencode`/`kilo` bridges.
 * **[nio](https://github.com/nio-labs/nio)** — Zero-dependency Rust AI coding agent for macOS, Linux, Windows, and Termux.
 
 ### Runtimes, SDKs & Models
