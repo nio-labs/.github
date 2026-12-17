@@ -44,6 +44,16 @@ flowchart LR
 <table>
   <tr>
     <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/nio-labs/nio-cm/main/docs/screenshots/workspace.png" alt="NioCM Workspace" />
+      <br /><sub><b>NioCM</b> — 10-pane spatial agentic terminal &amp; file explorer</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/nio-labs/nio-cm/main/docs/screenshots/fleet-runner.png" alt="NioCM Fleet Runner" />
+      <br /><sub><b>NioCM Fleet Runner</b> — Multi-desk distributed agent orchestration</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <img src="https://raw.githubusercontent.com/nio-labs/nio/main/screenshots/nio.png" alt="NioAI CLI" />
       <br /><sub><b>NioAI</b> — Inline CLI with fluid typewriter streaming</sub>
     </td>
